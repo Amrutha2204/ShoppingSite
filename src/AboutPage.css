@@ -1,0 +1,33 @@
+.about-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3cbcb;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.about-container h2 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.about-container h3 {
+  color: #34495e;
+  margin-top: 1.5rem;
+}
+
+.about-container p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-container li {
+  margin-bottom: 0.5rem;
+}
